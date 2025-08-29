@@ -1,0 +1,5 @@
+ogfx_version: "1.0"
+title: "strings_sstg_global"
+file: "../positive/strings_sstg_global.ogfx"
+expect: {}
+

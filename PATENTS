@@ -1,0 +1,39 @@
+OpenGrid Specification Patent Non-Assertion Pledge (v1.0)
+
+Coltec (on behalf of the OpenGrid Working Group) ("Pledger") pledges that it will not
+assert any of its patent claims that are necessarily infringed by an implementation
+of the normative portions of the OpenGrid File Format (OGF-X) v1.0 RFC
+("Essential Claims") against any party ("You") for making, using, selling, offering
+for sale, importing, or otherwise distributing compliant implementations of OGF-X.
+
+Scope
+- "Essential Claims" are those patent claims that are necessarily infringed by
+  implementing the normative requirements of the OGF-X v1.0 RFC, where such
+  infringement cannot be avoided by an alternative, compliant implementation.
+- This pledge does NOT extend to: (a) non-normative examples; (b) optional features
+  not marked as REQUIRED/MUST in the RFC; (c) reference implementations; (d) any
+  other specifications or products; (e) trademarks, trade dress, or copyrights.
+
+Conditions & Termination
+- This pledge is terminated and becomes void as to You if You, directly or indirectly,
+  assert any patent claim against Pledger or any OGF-X implementer alleging that an
+  OGF-X-compliant implementation infringes Your patent.
+- Defensive counterclaims in response to a prior suit do not constitute assertion.
+- This pledge does not create any right to use Pledger's trademarks.
+
+Contributors
+- By submitting contributions to this repository that modify the OGF-X specification
+  or registries, You represent that You are legally permitted to do so and
+  agree to license any of Your Essential Claims under the same non-assertion
+  terms with respect to the contributed material.
+
+No Warranty
+- THE SPECIFICATION IS PROVIDED "AS IS", WITHOUT WARRANTIES OF ANY KIND.
+
+Reservation
+- Pledger reserves the right to discontinue or modify this pledge prospectively.
+  Any such change will not terminate rights granted for existing OGF-X v1.0-compliant
+  implementations obtained prior to the change.
+
+Contact
+- For questions about this pledge, email: legal@coltec.ai

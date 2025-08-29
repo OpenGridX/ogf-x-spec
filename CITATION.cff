@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use OpenGrid (OGF-X) in academic work, please cite this RFC."
+title: "OpenGrid File Format (OGF-X) v1.0 - RFC"
+abstract: >
+  OGF-X is a seekable, tile-indexed container for spreadsheet workbooks with
+  adaptive dense/sparse tiles, per-page compression, a delta log for incremental
+  edits, dual TOCs for robustness, and a forward-compatibility TLV mechanism.
+  This citation refers to the v1.0 RFC (release candidate) and associated registries.
+authors:
+  - family-names: Colson
+    given-names: Frankie
+    affiliation: Coltec / OpenGrid Working Group
+  - name: OpenGrid Working Group
+version: "v1.0-RC1"
+doi: "10.5281/zenodo.TBD"
+date-released: "2025-08-28"
+license: "CC-BY-4.0"
+url: "https://github.com/OpenGridWG/ogf-x-spec"
+repository-code: "https://github.com/OpenGridWG/ogf-x-spec"
+keywords:
+  - spreadsheets
+  - columnar
+  - compression
+  - HTTP Range
+  - RFC
+type: standard

@@ -1,0 +1,5 @@
+ogfx_version: "1.0"
+title: "strings_ssts_sheet"
+file: "../positive/strings_ssts_sheet.ogfx"
+expect: {}
+

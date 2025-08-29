@@ -1,0 +1,5 @@
+ogfx_version: "1.0"
+title: "sparse_basic"
+file: "../positive/sparse_basic.ogfx"
+expect: {}
+

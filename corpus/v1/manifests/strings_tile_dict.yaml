@@ -1,0 +1,5 @@
+ogfx_version: "1.0"
+title: "strings_tile_dict"
+file: "../positive/strings_tile_dict.ogfx"
+expect: {}
+

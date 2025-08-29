@@ -1,0 +1,5 @@
+ogfx_version: "1.0"
+title: "multipage_dense"
+file: "../positive/multipage_dense.ogfx"
+expect: {}
+

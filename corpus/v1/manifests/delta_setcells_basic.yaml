@@ -1,0 +1,5 @@
+ogfx_version: "1.0"
+title: "delta_setcells_basic"
+file: "../positive/delta_setcells_basic.ogfx"
+expect: {}
+

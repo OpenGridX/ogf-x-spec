@@ -1,0 +1,5 @@
+ogfx_version: "1.0"
+title: "named_ranges_absolute"
+file: "../positive/named_ranges_absolute.ogfx"
+expect: {}
+

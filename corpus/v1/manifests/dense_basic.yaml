@@ -1,0 +1,5 @@
+ogfx_version: "1.0"
+title: "dense_basic"
+file: "../positive/dense_basic.ogfx"
+expect: {}
+

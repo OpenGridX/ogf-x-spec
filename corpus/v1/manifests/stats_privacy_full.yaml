@@ -1,0 +1,5 @@
+ogfx_version: "1.0"
+title: "stats_privacy_full"
+file: "../positive/stats_privacy_full.ogfx"
+expect: {}
+
